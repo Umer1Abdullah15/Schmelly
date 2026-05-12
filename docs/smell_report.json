@@ -1,0 +1,453 @@
+{
+  "files": [
+    "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py"
+  ],
+  "active_smells": [
+    "DuplicatedCode",
+    "LargeParameterList",
+    "MagicNumbers",
+    "LongMethod",
+    "FeatureEnvy",
+    "GodClass"
+  ],
+  "thresholds_used": {
+    "LongMethod": {
+      "max_lines": 30,
+      "max_branches": 6
+    },
+    "GodClass": {
+      "max_methods": 10,
+      "max_fields": 12,
+      "max_lines": 300
+    },
+    "DuplicatedCode": {
+      "min_sequence": 3
+    },
+    "LargeParameterList": {
+      "max_params": 5
+    },
+    "MagicNumbers": {
+      "ignore": [
+        0,
+        1,
+        -1,
+        2,
+        10,
+        100,
+        1000,
+        10000,
+        100000,
+        99,
+        999,
+        9999,
+        99999,
+        999999
+      ]
+    },
+    "FeatureEnvy": {
+      "min_external_accesses": 4
+    }
+  },
+  "findings": [
+    {
+      "smell": "LongMethod",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 113,
+      "end": 139,
+      "message": "Function 'calculate_fees' is long (27 lines) or complex (6 branches). Thresholds: lines>=30|branches>=6"
+    },
+    {
+      "smell": "GodClass",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 33,
+      "end": 198,
+      "message": "Class 'UniversityPortal' looks like a God Class: methods=12, fields~=0, lines=166. Thresholds: methods>=10, fields>=12, lines>=300"
+    },
+    {
+      "smell": "DuplicatedCode",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 81,
+      "end": 86,
+      "message": "Duplicated block of 3 statements (found 2 similar occurrences in code)."
+    },
+    {
+      "smell": "LargeParameterList",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 11,
+      "end": 21,
+      "message": "Function '__init__' has 7 parameters (> 5)."
+    },
+    {
+      "smell": "LargeParameterList",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 25,
+      "end": 30,
+      "message": "Function '__init__' has 6 parameters (> 5)."
+    },
+    {
+      "smell": "LargeParameterList",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 44,
+      "end": 49,
+      "message": "Function 'register_student' has 9 parameters (> 5)."
+    },
+    {
+      "smell": "LargeParameterList",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 51,
+      "end": 53,
+      "message": "Function 'add_course' has 6 parameters (> 5)."
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 39,
+      "end": 39,
+      "message": "Magic number literal found: 21"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 40,
+      "end": 40,
+      "message": "Magic number literal found: 75"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 74,
+      "end": 74,
+      "message": "Magic number literal found: 60"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 119,
+      "end": 119,
+      "message": "Magic number literal found: 4000"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 120,
+      "end": 120,
+      "message": "Magic number literal found: 12000"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 123,
+      "end": 123,
+      "message": "Magic number literal found: 3.5"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 124,
+      "end": 124,
+      "message": "Magic number literal found: 0.9"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 125,
+      "end": 125,
+      "message": "Magic number literal found: 3.0"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 126,
+      "end": 126,
+      "message": "Magic number literal found: 0.95"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 128,
+      "end": 128,
+      "message": "Magic number literal found: 1.2"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 147,
+      "end": 147,
+      "message": "Magic number literal found: 40"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 148,
+      "end": 148,
+      "message": "Magic number literal found: 50"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 189,
+      "end": 189,
+      "message": "Magic number literal found: 3.8"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 230,
+      "end": 230,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 230,
+      "end": 230,
+      "message": "Magic number literal found: 5"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 230,
+      "end": 230,
+      "message": "Magic number literal found: 3.6"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 230,
+      "end": 230,
+      "message": "Magic number literal found: 50000"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 231,
+      "end": 231,
+      "message": "Magic number literal found: 102"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 231,
+      "end": 231,
+      "message": "Magic number literal found: 4"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 231,
+      "end": 231,
+      "message": "Magic number literal found: 2.5"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 231,
+      "end": 231,
+      "message": "Magic number literal found: 45000"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 232,
+      "end": 232,
+      "message": "Magic number literal found: 103"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 232,
+      "end": 232,
+      "message": "Magic number literal found: 7"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 232,
+      "end": 232,
+      "message": "Magic number literal found: 3.9"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 232,
+      "end": 232,
+      "message": "Magic number literal found: 60000"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 235,
+      "end": 235,
+      "message": "Magic number literal found: 3"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 235,
+      "end": 235,
+      "message": "Magic number literal found: 201"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 236,
+      "end": 236,
+      "message": "Magic number literal found: 4"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 236,
+      "end": 236,
+      "message": "Magic number literal found: 105"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 237,
+      "end": 237,
+      "message": "Magic number literal found: 3"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 237,
+      "end": 237,
+      "message": "Magic number literal found: 307"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 240,
+      "end": 240,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 241,
+      "end": 241,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 242,
+      "end": 242,
+      "message": "Magic number literal found: 102"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 243,
+      "end": 243,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 246,
+      "end": 246,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 246,
+      "end": 246,
+      "message": "Magic number literal found: 65"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 247,
+      "end": 247,
+      "message": "Magic number literal found: 102"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 247,
+      "end": 247,
+      "message": "Magic number literal found: 90"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 248,
+      "end": 248,
+      "message": "Magic number literal found: 103"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 248,
+      "end": 248,
+      "message": "Magic number literal found: 50"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 250,
+      "end": 250,
+      "message": "Magic number literal found: 101"
+    },
+    {
+      "smell": "MagicNumbers",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 251,
+      "end": 251,
+      "message": "Magic number literal found: 103"
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 62,
+      "end": 78,
+      "message": "Method 'enroll_student' accesses other objects' attributes 13 times vs self 4. Suspected Feature Envy (threshold: 4)."
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 80,
+      "end": 95,
+      "message": "Method 'drop_course' accesses other objects' attributes 8 times vs self 2. Suspected Feature Envy (threshold: 4)."
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 113,
+      "end": 139,
+      "message": "Method 'calculate_fees' accesses other objects' attributes 15 times vs self 3. Suspected Feature Envy (threshold: 4)."
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 141,
+      "end": 157,
+      "message": "Method 'mark_results' accesses other objects' attributes 8 times vs self 2. Suspected Feature Envy (threshold: 4)."
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 182,
+      "end": 198,
+      "message": "Method 'overworked_function' accesses other objects' attributes 10 times vs self 2. Suspected Feature Envy (threshold: 4)."
+    },
+    {
+      "smell": "FeatureEnvy",
+      "file": "D:\\Work\\Uni\\Semester 07\\SRe\\Assignment 02\\university_portal_smelly.py",
+      "start": 215,
+      "end": 220,
+      "message": "Method 'risky_students' accesses other objects' attributes 5 times vs self 1. Suspected Feature Envy (threshold: 4)."
+    }
+  ],
+  "summary": {
+    "DuplicatedCode": 1,
+    "FeatureEnvy": 6,
+    "GodClass": 1,
+    "LargeParameterList": 4,
+    "LongMethod": 1,
+    "MagicNumbers": 43
+  }
+}

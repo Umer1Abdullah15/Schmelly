@@ -1,0 +1,28 @@
+# config.yaml - smoke-test settings for detect_smells.py
+
+LongMethod:
+  enabled: true
+  max_lines: 30
+  max_branches: 6
+
+GodClass:
+  enabled: true
+  max_methods: 10
+  max_fields: 12
+  max_lines: 300
+
+DuplicatedCode:
+  enabled: true
+  min_sequence: 3
+
+LargeParameterList:
+  enabled: true
+  max_params: 5
+
+MagicNumbers:
+  enabled: true
+  ignore: [0, 1, -1, 2, 10, 100, 1000, 10000, 100000, 99, 999, 9999, 99999, 999999]
+
+FeatureEnvy:
+  enabled: true
+  min_external_accesses: 4
